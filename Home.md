@@ -8,7 +8,7 @@ Free software: [`MIT`](https://github.com/Choih0401/pyEugene/blob/main/LICENSE)
 - 32 Bit Development environment
 - Eugene Web Account (need Eugene securities account)
 
-# Useful Links
+## Useful Links
 
 [How to use Champion Open API](https://www.eugenefn.com/opapi/opapi100.do)
 [Getting start with anaconda](https://docs.anaconda.com/free/anaconda/getting-started/index.html)
