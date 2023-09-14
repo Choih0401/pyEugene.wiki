@@ -10,8 +10,6 @@ Free software: [`MIT`](https://github.com/Choih0401/pyEugene/blob/main/LICENSE)
 
 ## Useful Links
 
-[How to use Champion Open API](https://www.eugenefn.com/opapi/opapi100.do)
-
-[Getting start with anaconda](https://docs.anaconda.com/free/anaconda/getting-started/index.html)
-
+[How to use Champion Open API](https://www.eugenefn.com/opapi/opapi100.do) <br>
+[Getting start with anaconda](https://docs.anaconda.com/free/anaconda/getting-started/index.html) <br>
 [Using dynamicCall on PyQt5](https://doc.qt.io/qt-5/qaxbase.html#dynamicCall)
