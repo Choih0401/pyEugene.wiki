@@ -1,4 +1,3 @@
-# Home
 Eugene Investment & Securities Champion Open Api Python Wrapper
 
 Free software: [`MIT`](https://github.com/Choih0401/pyEugene/blob/main/LICENSE)
